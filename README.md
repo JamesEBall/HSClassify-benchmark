@@ -1,3 +1,43 @@
+---
+language:
+- en
+- th
+- vi
+- zh
+pretty_name: HSClassify Benchmark
+size_categories:
+- n<1K
+task_categories:
+- text-classification
+tags:
+- hs-codes
+- trade
+- customs
+- harmonized-system
+- benchmark
+dataset_info:
+  features:
+  - name: text
+    dtype: string
+  - name: expected_hs_code
+    dtype: string
+  - name: category
+    dtype: string
+  - name: language
+    dtype: string
+  - name: notes
+    dtype: string
+  config_name: default
+  splits:
+  - name: test
+    num_examples: 78
+configs:
+- config_name: default
+  data_files:
+  - split: test
+    path: benchmark_cases.csv
+---
+
 # HSClassify Benchmark
 
 Benchmark suite for evaluating the [HSClassify](https://github.com/JamesEBall/HSClassify_micro) HS code classifier.
